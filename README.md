@@ -20,10 +20,7 @@ A ***really*** cool quote:
 
 I finally took the first step on making my first contributions! I'll try extra hard to make a great first one and for it t be the first of many.
 
-And in the meantime I started project for myself!</br>
-So you should keep an eye  on the _soon to be_ funny website [troxof.me](http://troxof.me) and [rockpaperscissors.games](http://rockpaperscissors.games)
-
-Also I still don't have a main page yet but it'll be available on [foxort.me](http://foxort.me) once finished
+Also I still don't have a main page yet but it'll be available on [foxort.fr](http://foxort.fr) once finished
 
 ---
 <details>
@@ -32,7 +29,7 @@ Also I still don't have a main page yet but it'll be available on [foxort.me](ht
 ### Want to contact me ? 
 </summary>
 
-You can do so sending an email to: [contact@foxort.me](mailto:contact@foxort.me)
+You can do so sending an email to: [contact@foxort.fr](mailto:contact@foxort.fr)
 
 Or connect with me on <a href="https://www.linkedin.com/in/tino-tempesta/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin (clickable)" height="20"/> </a>
 </details>
